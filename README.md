@@ -122,9 +122,9 @@ Unsigned integers: Represent only non-negative values (0 and positive numbers). 
 Signed integers: Represent both negative and positive integers (as well as zero). So, it will be the number devided by two. For example, −32768 to 32767.
 5. How a Negative Integer Is Represented Using Two's Complement
 To find the two's complement representation of a negative number -X in a fixed bit width:
-1. Write out the binary representation of the positive +X.
-2. Invert all the bits (change every 0 to 1 and every 1 to 0).
-3. Add 1 to the inverted binary value.
+Write out the binary representation of the positive +X.
+Invert all the bits (change every 0 to 1 and every 1 to 0).
+Add 1 to the inverted binary value.
 Why it is useful: The CPU can add and subtract signed two's complement numbers using the same adder hardware as unsigned numbers, and there is only a single representation of zero.
 6. Why x86-64 Uses Little-Endian Byte Ordering & qword_value in Memory
 Why little-endian: In little-endian ordering, the least significant byte is stored at the lowest memory address, and the most significant byte is stored at the highest address. A major advantage is that reading a multi-byte integer from a single base address works consistently across different operand sizes.
