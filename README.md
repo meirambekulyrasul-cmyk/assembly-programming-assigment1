@@ -66,16 +66,27 @@ DIV: devides first_number by second_number in RAX.
 Signed ADD: Loads signed_number into RAX and adds second_number.
 
 Verification Results Table
+
 | Operation \ Variable | Instruction | Expected Result | Hex Representation |
+
 | copy_byte | MOVZX \ MOV | 42 | 0x000000000000002A |
+
 | copy_word | MOVZX \ MOV | 4660 | 0x0000000000001234 |
+
 | copy_dword | MOV | 305419896 | 0x0000000012345678 |
+
 | copy_qword | MOV | 1234605616436508552 | 0x1122334455667788 |
+
 | Addition | ADD | 133 | 0x0000000000000085 |
+
 | Subtraction | SUB | 117 | 0x0000000000000075 |
+
 | Multiplication | IMUL | 1000 | 0x00000000000003E8 |
+
 | Unsigned Division Quotient | DIV | 15 | 0x000000000000000F |
+
 | Unsigned Division Remainder | DIV | 5 | 0x0000000000000005 |
+
 | Signed Addition | ADD | -29 | 0xFFFFFFFFFFFFFFE3 |
 
 E. Instructions to Assemble and Run
